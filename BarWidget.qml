@@ -6,8 +6,8 @@ BarWidget {
   id: root
   moduleName: "aliaqil.audio-switch"
 
-  implicitWidth: button.implicitWidth
-  implicitHeight: button.implicitHeight
+  implicitWidth: root.vertical ? root.barSize : button.implicitWidth
+  implicitHeight: root.vertical ? button.implicitHeight : root.barSize
 
   Commons.Translations {
     id: strings
